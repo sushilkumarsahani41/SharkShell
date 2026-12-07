@@ -4,5 +4,4 @@ data/
 *.db
 .secrets/
 dist/
-
 config.bat
